@@ -116,9 +116,9 @@ Gestão completa do ciclo de vida de produto: discovery, MVP, pricing ancorado e
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU-USERNAME-AQUI&show_icons=true&theme=default&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alanvitorino&show_icons=true&theme=default&hide_border=true&include_all_commits=true)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=SEU-USERNAME-AQUI&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=alanvitorino&hide_border=true)
 
 </div>
 
@@ -126,7 +126,7 @@ Gestão completa do ciclo de vida de produto: discovery, MVP, pricing ancorado e
 
 <div align="center">
 
-📫 **[LinkedIn](https://www.linkedin.com/in/alan-vitorino/)** · Aberto a conversas com equipas de produto em Portugal
+📫 **[LinkedIn](https://www.linkedin.com/in/alan-vitorino/)** · Aberto a conversas com equipas de produto.
 
 **"Sei onde dói porque doeu em mim. E sei transformar dor em produto."**
 
